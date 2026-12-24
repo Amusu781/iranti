@@ -1,0 +1,1 @@
+{"dependencies":{"ws":"^8.18.0"},"description":"Ìrántí — a Twilio voice agent that calls elders at medicine time and talks with them in English, Pidgin, Yoruba, Hausa or Igbo. Track 1, Twilio Voice AI Hackathon.","engines":{"node":">=20"},"main":"src/server.js","name":"iranti","scripts":{"start":"node src/server.js","test":"node --test test/test.js"},"version":"0.1.0"}
